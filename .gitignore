@@ -1,0 +1,6 @@
+*.csv
+*.pdf
+*.xlsm
+*.xlsx
+prova.html
+node_modules/

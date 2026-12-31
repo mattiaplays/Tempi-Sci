@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ski Times</title>
+<meta name="theme-color" content="#102a43">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ski Times">
+<!--PWA-->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<!--/PWA-->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Ski Times</h1><button id="nuovo" class="chiaro" hidden>New file</button></header>
+<main id="vista"></main>
+<footer id="barra" hidden></footer>
+<input type="file" id="file" hidden>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="vendor/jspdf.plugin.autotable.min.js"></script>
+<script src="fonts.js"></script>
+<script src="logo.js"></script>
+<script src="logic.js"></script>
+<script src="pdf.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
